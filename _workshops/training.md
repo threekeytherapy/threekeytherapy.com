@@ -39,8 +39,7 @@ In this way, group practice complements somatic therapy. It allows you to work d
 
 ## Pricing
 
-**Regular somatic therapy clients**: 5 €  
-**Single Session:** 15 € (standard) / 10 € (reduced)  
+15 € (standard) / 10 € (reduced)  
 
 ---
 
