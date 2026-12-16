@@ -1,5 +1,5 @@
 ---
-title: Manuvision Two-Year Education Programme '27–'28
+title: Manuvision Two-Year Education Programme '28–'29
 subtitle: 
 description: Intensive 2-year programme with over 1000 hours of training and therapeutic practice, spread between Barcelona and Amsterdam
 featured_image: /images/education.jpg

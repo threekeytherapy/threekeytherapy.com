@@ -4,7 +4,7 @@ subtitle:
 description: Courses in Amsterdam to explore the fundamental concepts behind somatic therapy. <br><br> 19 & 20 Dec - Pulsation, Breath, and Emotions
 featured_image: /images/seminar.jpg
 homepage_image: /images/seminar.jpg
-date: 2023-11-01 00:00:00
+date: 2023-11-02 00:00:00
 ---
 
 ## Manuvision Seminars
@@ -15,17 +15,6 @@ Each day typically includes meditation, group sharing, training, and giving and 
 
 The seminars are a space to learn, connect, and grow – both as a practitioner and a person.
 They are suited for people without experience as well as seasoned professionals.
-
-<!--
-## Teacher
-
-The seminar will be led by [Steffen Lundgaard](https://manuvision.es/en/steffen-en/), founder of Manuvision Barcelona, who has been teaching since 2007.
-
-More about:
-* [Manuvision treatments](/workshops/somatic-therapy)  
-* [The Manuvision school](../about#about-manuvision)  
-* [The two-year education programme](/workshops/education)
--->
 
 ## Location
 
@@ -50,6 +39,11 @@ We’ll explore shifts between the sympathetic and parasympathetic nervous syste
 **Pricing:** This seminar will be income based - 110 / 150 / 180 euros
 
 <!--
+
+## Teacher
+
+The seminar will be led by [Steffen Lundgaard](https://manuvision.es/en/steffen-en/), founder of Manuvision Barcelona, who has been teaching since 2007.
+
 ## Pricing
 
 **Standard:** 280 €  
