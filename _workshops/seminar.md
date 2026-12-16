@@ -1,7 +1,7 @@
 ---
 title: Seminars
 subtitle:
-description: Courses in Amsterdam to explore the fundamental concepts behind somatic therapy. <br><br> 19 & 20 Dec - Pulsation, Breath, and Emotions <br> 6 & 7 Feb - TBC.
+description: Courses in Amsterdam to explore the fundamental concepts behind somatic therapy. <br><br> 19 & 20 Dec - Pulsation, Breath, and Emotions
 featured_image: /images/seminar.jpg
 homepage_image: /images/seminar.jpg
 date: 2023-11-01 00:00:00
@@ -48,13 +48,6 @@ We’ll explore shifts between the sympathetic and parasympathetic nervous syste
 **Teacher:** Claus Mullie
 
 **Pricing:** This seminar will be income based - 110 / 150 / 180 euros
-
-### **6 & 7 February 2027: TBC (10:00 - 18:00)**
-
-
-**Teacher:** Claus Mullie
-
-**Pricing:**
 
 <!--
 ## Pricing
